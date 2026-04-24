@@ -1,0 +1,1648 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta http-equiv="X-UA-Compatible" content="IE=edge"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <meta name="description" content="Rafal Sadowski — Network Designer, Systems Administrator, Cisco & Linux Engineer based in Dublin, Ireland. Open to new opportunities."/>
+
+  <!-- ── OPEN GRAPH ──────────────────────────────────────── -->
+  <meta property="og:title" content="Rafal Sadowski — Network Designer & IT Professional"/>
+  <meta property="og:description" content="Network Designer & IT professional with expertise in Linux, Cisco, VMware, and cloud infrastructure. Based in Dublin, Ireland."/>
+  <meta property="og:type" content="profile"/>
+  <meta property="og:url" content="https://multiaiassistant.heliohost.us/cv/cv.html"/>
+  <meta property="og:locale" content="en_IE"/>
+  <meta name="twitter:card" content="summary"/>
+  <meta name="twitter:title" content="Rafal Sadowski — Network Designer & IT Professional"/>
+  <meta name="twitter:description" content="Network Designer & IT professional with expertise in Linux, Cisco, VMware, and cloud infrastructure. Based in Dublin, Ireland."/>
+
+  <title>Rafal Sadowski — Resume CV</title>
+
+  <!-- ── JSON-LD STRUCTURED DATA ───────────────────────── -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Rafal Sadowski",
+    "jobTitle": "Network Designer & IT Professional",
+    "description": "Experienced Technical Support Analyst and Network Designer with expertise in Linux, Cisco, VMware, and cloud infrastructure.",
+    "url": "https://multiaiassistant.heliohost.us/cv/cv.html",
+    "telephone": "+353877556749",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Dublin",
+      "addressCountry": "IE"
+    },
+    "alumniOf": [
+      {
+        "@type": "CollegeOrUniversity",
+        "name": "TU Dublin",
+        "sameAs": "https://www.tudublin.ie"
+      }
+    ],
+    "worksFor": {
+      "@type": "Organization",
+      "name": "Dell Technologies"
+    },
+    "knowsAbout": ["Linux", "Cisco Networking", "VMware", "Network Design", "Cloud Architecture", "DevOps"],
+    "hasCredential": [
+      { "@type": "EducationalOccupationalCredential", "name": "CCNA", "credentialCategory": "certification" },
+      { "@type": "EducationalOccupationalCredential", "name": "CompTIA Linux+", "credentialCategory": "certification" },
+      { "@type": "EducationalOccupationalCredential", "name": "VMware VCAP 6.5", "credentialCategory": "certification" },
+      { "@type": "EducationalOccupationalCredential", "name": "Prince2", "credentialCategory": "certification" }
+    ]
+  }
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@300;400;600;700&family=Barlow:wght@300;400;500&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet"/>
+
+  <style>
+    /* ── CSS VARIABLES ─────────────────────────────────────── */
+    :root {
+      --bg:           #0B0F1A;
+      --bg2:          #0F1525;
+      --surface:      #111827;
+      --card:         #1A2235;
+      --card-hover:   #1F2840;
+      --border:       #243044;
+      --accent:       #0CD2A4;
+      --accent-glow:  rgba(12,210,164,0.20);
+      --accent-dim:   rgba(12,210,164,0.08);
+      --text-primary: #E2E8F4;
+      --text-sec:     #8899AA;
+      --text-muted:   #4A5A70;
+      --ff-head:      'Barlow Condensed', sans-serif;
+      --ff-body:      'Barlow', sans-serif;
+      --ff-mono:      'JetBrains Mono', monospace;
+      --radius:       10px;
+      --transition:   0.35s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+
+    /* ── RESET & BASE ──────────────────────────────────────── */
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; font-size: 16px; }
+    body {
+      background: var(--bg);
+      color: var(--text-primary);
+      font-family: var(--ff-body);
+      font-weight: 400;
+      line-height: 1.7;
+      overflow-x: hidden;
+    }
+    a { color: var(--accent); text-decoration: none; transition: opacity var(--transition); }
+    a:hover { opacity: 0.8; }
+    img { max-width: 100%; display: block; }
+    ul { list-style: none; }
+    button { cursor: pointer; font-family: inherit; }
+
+    /* ── SCROLLBAR ─────────────────────────────────────────── */
+    ::-webkit-scrollbar { width: 6px; }
+    ::-webkit-scrollbar-track { background: var(--bg); }
+    ::-webkit-scrollbar-thumb { background: var(--border); border-radius: 3px; }
+    ::-webkit-scrollbar-thumb:hover { background: var(--accent); }
+
+    /* ── LAYOUT HELPERS ────────────────────────────────────── */
+    .container { max-width: 1100px; margin: 0 auto; padding: 0 2rem; }
+    .section { padding: 100px 0; }
+    .section-title {
+      font-family: var(--ff-head);
+      font-size: clamp(2.2rem, 5vw, 3.2rem);
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      color: var(--text-primary);
+      margin-bottom: 0.3rem;
+    }
+    .section-title span { color: var(--accent); }
+    .section-subtitle {
+      font-family: var(--ff-mono);
+      font-size: 0.78rem;
+      color: var(--accent);
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      margin-bottom: 1rem;
+    }
+    .section-line {
+      width: 60px; height: 3px;
+      background: var(--accent);
+      margin-bottom: 3.5rem;
+      border-radius: 2px;
+    }
+
+    /* Reveal animation base */
+    .reveal {
+      opacity: 0;
+      transform: translateY(32px);
+      transition: opacity 0.7s ease, transform 0.7s ease;
+    }
+    .reveal.visible {
+      opacity: 1;
+      transform: none;
+    }
+
+    /* ── NAVIGATION ────────────────────────────────────────── */
+    #nav {
+      position: fixed; top: 0; left: 0; right: 0; z-index: 1000;
+      padding: 1.2rem 0;
+      transition: background var(--transition), padding var(--transition), box-shadow var(--transition);
+    }
+    #nav.scrolled {
+      background: rgba(11,15,26,0.96);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      padding: 0.7rem 0;
+      box-shadow: 0 2px 30px rgba(0,0,0,0.4);
+    }
+    .nav-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+    .nav-logo {
+      font-family: var(--ff-head);
+      font-size: 1.4rem;
+      font-weight: 700;
+      color: var(--text-primary);
+      letter-spacing: 0.05em;
+    }
+    .nav-logo span { color: var(--accent); }
+    .nav-links {
+      display: flex;
+      gap: 2.2rem;
+      align-items: center;
+    }
+    .nav-links a {
+      font-family: var(--ff-mono);
+      font-size: 0.75rem;
+      color: var(--text-sec);
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      transition: color var(--transition);
+      position: relative;
+    }
+    .nav-links a::after {
+      content: '';
+      position: absolute; bottom: -4px; left: 0; right: 0;
+      height: 1px; background: var(--accent);
+      transform: scaleX(0); transform-origin: right;
+      transition: transform var(--transition);
+    }
+    .nav-links a:hover { color: var(--accent); opacity: 1; }
+    .nav-links a:hover::after { transform: scaleX(1); transform-origin: left; }
+    .nav-hire {
+      font-family: var(--ff-mono);
+      font-size: 0.75rem;
+      color: var(--accent) !important;
+      border: 1px solid var(--accent);
+      padding: 0.4rem 1rem;
+      border-radius: 4px;
+      transition: background var(--transition), color var(--transition) !important;
+    }
+    .nav-hire:hover { background: var(--accent); color: var(--bg) !important; opacity: 1 !important; }
+    .nav-hire::after { display: none; }
+
+    /* Social icons in nav */
+    .nav-social {
+      display: flex;
+      align-items: center;
+      gap: 0.8rem;
+    }
+    .nav-social a {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 30px; height: 30px;
+      border: 1px solid var(--border);
+      border-radius: 4px;
+      color: var(--text-muted);
+      transition: border-color var(--transition), color var(--transition);
+    }
+    .nav-social a:hover { border-color: var(--accent); color: var(--accent); opacity: 1; }
+    .nav-social a svg { width: 14px; height: 14px; fill: currentColor; }
+    .nav-social a::after { display: none !important; }
+
+    /* Hamburger */
+    .nav-hamburger {
+      display: none;
+      flex-direction: column;
+      gap: 5px;
+      background: none;
+      border: none;
+      padding: 4px;
+    }
+    .nav-hamburger span {
+      display: block; width: 24px; height: 2px;
+      background: var(--text-primary);
+      border-radius: 1px;
+      transition: transform var(--transition), opacity var(--transition);
+    }
+    .nav-hamburger.open span:nth-child(1) { transform: rotate(45deg) translate(5px, 5px); }
+    .nav-hamburger.open span:nth-child(2) { opacity: 0; }
+    .nav-hamburger.open span:nth-child(3) { transform: rotate(-45deg) translate(5px, -5px); }
+
+    /* Mobile nav */
+    #mobile-menu {
+      display: none;
+      position: fixed; top: 0; left: 0; right: 0; bottom: 0; z-index: 999;
+      background: rgba(11,15,26,0.98);
+      backdrop-filter: blur(20px);
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 2.5rem;
+    }
+    #mobile-menu.open { display: flex; }
+    #mobile-menu a {
+      font-family: var(--ff-head);
+      font-size: 2.5rem;
+      font-weight: 700;
+      color: var(--text-primary);
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      transition: color var(--transition);
+    }
+    #mobile-menu a:hover { color: var(--accent); }
+    .mobile-social {
+      display: flex;
+      gap: 1.5rem;
+    }
+    .mobile-social a {
+      font-family: var(--ff-mono);
+      font-size: 0.8rem !important;
+      color: var(--text-muted) !important;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+    }
+    .mobile-social a:hover { color: var(--accent) !important; }
+
+    /* ── HERO ──────────────────────────────────────────────── */
+    #hero {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      position: relative;
+      overflow: hidden;
+      padding-top: 80px;
+    }
+    #hero::before {
+      content: '';
+      position: absolute; inset: 0;
+      background-image: radial-gradient(circle, rgba(36,48,68,0.7) 1px, transparent 1px);
+      background-size: 32px 32px;
+      pointer-events: none;
+    }
+    #hero::after {
+      content: '';
+      position: absolute; left: 0; right: 0; bottom: 0; height: 200px;
+      background: linear-gradient(transparent, var(--bg));
+      pointer-events: none;
+    }
+    .hero-orb {
+      position: absolute;
+      width: 600px; height: 600px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(12,210,164,0.08) 0%, transparent 70%);
+      top: -100px; right: -100px;
+      pointer-events: none;
+    }
+    .hero-content { position: relative; z-index: 1; }
+    .hero-tag {
+      font-family: var(--ff-mono);
+      font-size: 0.78rem;
+      color: var(--accent);
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      margin-bottom: 1.2rem;
+      display: flex;
+      align-items: center;
+      gap: 0.8rem;
+    }
+    .hero-tag::before {
+      content: '';
+      width: 30px; height: 1px;
+      background: var(--accent);
+    }
+    .hero-name {
+      font-family: var(--ff-head);
+      font-size: clamp(3.5rem, 10vw, 7rem);
+      font-weight: 700;
+      line-height: 0.95;
+      letter-spacing: 0.02em;
+      text-transform: uppercase;
+      color: var(--text-primary);
+      margin-bottom: 0.5rem;
+    }
+    .hero-name span { color: var(--accent); }
+    .hero-title {
+      font-family: var(--ff-head);
+      font-size: clamp(1.2rem, 3vw, 1.8rem);
+      font-weight: 300;
+      color: var(--text-sec);
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      margin-bottom: 2rem;
+    }
+    .typewriter {
+      display: inline-block;
+      color: var(--accent);
+      border-right: 2px solid var(--accent);
+      white-space: nowrap;
+      overflow: hidden;
+      animation: blink-caret 0.7s step-end infinite;
+    }
+    @keyframes blink-caret { 50% { border-color: transparent; } }
+
+    .hero-desc {
+      max-width: 520px;
+      color: var(--text-sec);
+      font-size: 1.05rem;
+      line-height: 1.8;
+      margin-bottom: 2.5rem;
+    }
+    .hero-cta {
+      display: flex;
+      gap: 1rem;
+      flex-wrap: wrap;
+      align-items: center;
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      font-family: var(--ff-mono);
+      font-size: 0.78rem;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      padding: 0.85rem 1.8rem;
+      border-radius: var(--radius);
+      border: 1.5px solid transparent;
+      transition: all var(--transition);
+      font-weight: 500;
+    }
+    .btn-primary {
+      background: var(--accent);
+      color: var(--bg);
+      border-color: var(--accent);
+    }
+    .btn-primary:hover {
+      background: transparent;
+      color: var(--accent);
+      opacity: 1;
+      box-shadow: 0 0 20px var(--accent-glow);
+    }
+    .btn-outline {
+      background: transparent;
+      color: var(--text-primary);
+      border-color: var(--border);
+    }
+    .btn-outline:hover {
+      border-color: var(--accent);
+      color: var(--accent);
+      opacity: 1;
+    }
+    .hero-scroll {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 0.5rem;
+      color: var(--text-muted);
+      font-family: var(--ff-mono);
+      font-size: 0.68rem;
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
+      margin-left: 1rem;
+    }
+    .scroll-line {
+      width: 1px; height: 50px;
+      background: linear-gradient(var(--accent), transparent);
+      animation: scrollDown 1.5s ease-in-out infinite;
+    }
+    @keyframes scrollDown {
+      0% { transform: scaleY(0); transform-origin: top; }
+      50% { transform: scaleY(1); transform-origin: top; }
+      51% { transform: scaleY(1); transform-origin: bottom; }
+      100% { transform: scaleY(0); transform-origin: bottom; }
+    }
+
+    /* ── ABOUT ─────────────────────────────────────────────── */
+    #about { background: var(--bg2); }
+    /* FIX: single column since no avatar */
+    .about-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 2rem;
+      align-items: start;
+      max-width: 760px;
+    }
+    .about-text p {
+      color: var(--text-sec);
+      margin-bottom: 1.2rem;
+      font-size: 1.05rem;
+      line-height: 1.85;
+    }
+    .about-text p:last-child { margin-bottom: 0; }
+    .about-info { display: flex; flex-wrap: wrap; gap: 1rem 2rem; margin-top: 1.2rem; }
+    .about-info-item { width: calc(50% - 1rem); }
+    .about-info-item {
+      display: flex;
+      gap: 0.5rem;
+      font-family: var(--ff-mono);
+      font-size: 0.8rem;
+      color: var(--text-sec);
+    }
+    .about-info-item strong { color: var(--accent); min-width: 70px; }
+
+    /* ── PROJECTS ──────────────────────────────────────────── */
+    #projects { background: var(--bg); }
+    .projects-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 1.5rem;
+    }
+    .project-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 2rem;
+      transition: border-color var(--transition), transform var(--transition), box-shadow var(--transition);
+      position: relative;
+      overflow: hidden;
+    }
+    .project-card::before {
+      content: '';
+      position: absolute; top: 0; left: 0; right: 0;
+      height: 2px;
+      background: linear-gradient(90deg, var(--accent), transparent);
+      opacity: 0;
+      transition: opacity var(--transition);
+    }
+    .project-card:hover {
+      border-color: var(--accent);
+      transform: translateY(-4px);
+      box-shadow: 0 16px 40px rgba(0,0,0,0.3);
+    }
+    .project-card:hover::before { opacity: 1; }
+    .project-icon {
+      width: 44px; height: 44px;
+      background: var(--accent-dim);
+      border-radius: 8px;
+      display: flex; align-items: center; justify-content: center;
+      margin-bottom: 1.2rem;
+      color: var(--accent);
+    }
+    .project-icon svg { width: 22px; height: 22px; }
+    .project-card h3 {
+      font-family: var(--ff-head);
+      font-size: 1.25rem;
+      font-weight: 600;
+      color: var(--text-primary);
+      margin-bottom: 0.8rem;
+      text-transform: uppercase;
+      letter-spacing: 0.03em;
+    }
+    .project-card p {
+      color: var(--text-sec);
+      font-size: 0.9rem;
+      line-height: 1.7;
+      margin-bottom: 1.2rem;
+    }
+    .project-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+    }
+    .tag {
+      font-family: var(--ff-mono);
+      font-size: 0.68rem;
+      color: var(--accent);
+      background: var(--accent-dim);
+      border: 1px solid rgba(12,210,164,0.2);
+      padding: 0.2rem 0.6rem;
+      border-radius: 3px;
+      letter-spacing: 0.05em;
+    }
+
+    /* ── SKILLS ────────────────────────────────────────────── */
+    #skills { background: var(--bg2); }
+    .skills-layout {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 3rem;
+    }
+    .skills-col h3 {
+      font-family: var(--ff-head);
+      font-size: 1.1rem;
+      font-weight: 600;
+      color: var(--accent);
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      margin-bottom: 1.8rem;
+      padding-bottom: 0.6rem;
+      border-bottom: 1px solid var(--border);
+    }
+    /* Skill bars */
+    .skill-item { margin-bottom: 1.4rem; }
+    .skill-header {
+      display: flex;
+      justify-content: space-between;
+      margin-bottom: 0.5rem;
+    }
+    .skill-name {
+      font-family: var(--ff-mono);
+      font-size: 0.82rem;
+      color: var(--text-primary);
+      letter-spacing: 0.05em;
+    }
+    .skill-pct {
+      font-family: var(--ff-mono);
+      font-size: 0.78rem;
+      color: var(--accent);
+    }
+    .skill-track {
+      height: 4px;
+      background: var(--border);
+      border-radius: 2px;
+      overflow: hidden;
+    }
+    .skill-fill {
+      height: 100%;
+      background: var(--accent);
+      border-radius: 2px;
+      width: 0%;
+      transition: width 1.2s cubic-bezier(0.4, 0, 0.2, 1);
+      box-shadow: 0 0 10px var(--accent-glow);
+    }
+    /* Services list */
+    .services-list { display: flex; flex-direction: column; gap: 0.6rem; }
+    .service-item {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+      padding: 0.7rem 1rem;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      font-size: 0.9rem;
+      color: var(--text-sec);
+      transition: border-color var(--transition), color var(--transition);
+    }
+    .service-item:hover { border-color: var(--accent); color: var(--text-primary); }
+    .service-dot {
+      width: 6px; height: 6px;
+      border-radius: 50%;
+      background: var(--accent);
+      flex-shrink: 0;
+    }
+    /* Interests */
+    .interests-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 0.8rem;
+    }
+    .interest-item {
+      display: flex;
+      align-items: center;
+      gap: 0.7rem;
+      padding: 0.8rem 1rem;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      font-size: 0.88rem;
+      color: var(--text-sec);
+    }
+    .interest-icon { font-size: 1.2rem; }
+
+    /* ── EDUCATION ─────────────────────────────────────────── */
+    #education { background: var(--bg); }
+    .timeline { position: relative; padding-left: 2.5rem; }
+    .timeline::before {
+      content: '';
+      position: absolute; left: 0; top: 0; bottom: 0;
+      width: 1px;
+      background: linear-gradient(var(--accent), var(--border), transparent);
+    }
+    .timeline-item {
+      position: relative;
+      margin-bottom: 3rem;
+      padding-left: 1.5rem;
+    }
+    .timeline-item::before {
+      content: '';
+      position: absolute;
+      left: -2.5rem;
+      top: 6px;
+      width: 12px; height: 12px;
+      border-radius: 50%;
+      background: var(--accent);
+      box-shadow: 0 0 12px var(--accent-glow);
+    }
+    .timeline-item::after {
+      content: '';
+      position: absolute;
+      left: calc(-2.5rem + 6px);
+      top: 12px;
+      width: 1.5rem; height: 1px;
+      background: var(--border);
+    }
+    .timeline-date {
+      font-family: var(--ff-mono);
+      font-size: 0.75rem;
+      color: var(--accent);
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
+      margin-bottom: 0.4rem;
+    }
+    .timeline-item h3 {
+      font-family: var(--ff-head);
+      font-size: 1.25rem;
+      font-weight: 600;
+      color: var(--text-primary);
+      text-transform: uppercase;
+      letter-spacing: 0.03em;
+      margin-bottom: 0.25rem;
+    }
+    .timeline-item h4 {
+      font-size: 0.92rem;
+      color: var(--text-sec);
+      font-weight: 400;
+    }
+    .timeline-icon {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      font-family: var(--ff-mono);
+      font-size: 0.72rem;
+      color: var(--text-muted);
+      margin-top: 0.5rem;
+    }
+    .timeline-icon svg { width: 14px; height: 14px; fill: var(--text-muted); }
+
+    /* ── WORK ──────────────────────────────────────────────── */
+    #work { background: var(--bg2); }
+    .tabs { display: flex; gap: 0; border-bottom: 1px solid var(--border); margin-bottom: 2.5rem; overflow-x: auto; }
+    .tab-btn {
+      font-family: var(--ff-mono);
+      font-size: 0.78rem;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      padding: 0.8rem 1.5rem;
+      background: none;
+      border: none;
+      color: var(--text-muted);
+      border-bottom: 2px solid transparent;
+      margin-bottom: -1px;
+      white-space: nowrap;
+      transition: color var(--transition), border-color var(--transition);
+    }
+    .tab-btn:hover { color: var(--text-sec); }
+    .tab-btn.active { color: var(--accent); border-bottom-color: var(--accent); }
+    .tab-panel { display: none; }
+    .tab-panel.active { display: block; }
+    .work-role {
+      font-family: var(--ff-head);
+      font-size: 1.8rem;
+      font-weight: 700;
+      color: var(--text-primary);
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      margin-bottom: 0.3rem;
+    }
+    .work-company {
+      font-family: var(--ff-mono);
+      font-size: 0.82rem;
+      color: var(--accent);
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      margin-bottom: 0.3rem;
+    }
+    .work-date {
+      font-family: var(--ff-mono);
+      font-size: 0.75rem;
+      color: var(--text-muted);
+      letter-spacing: 0.08em;
+      margin-bottom: 1.5rem;
+    }
+    .work-duties {
+      display: flex;
+      flex-direction: column;
+      gap: 0.6rem;
+    }
+    .work-duty {
+      display: flex;
+      align-items: flex-start;
+      gap: 0.75rem;
+      color: var(--text-sec);
+      font-size: 0.95rem;
+      padding: 0.7rem 1rem;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      border-left: 3px solid var(--accent);
+    }
+    .work-sub { margin-top: 2rem; padding-top: 1.5rem; border-top: 1px solid var(--border); }
+
+    /* ── CONTACT ───────────────────────────────────────────── */
+    #contact { background: var(--bg2); }
+    .contact-layout {
+      display: grid;
+      grid-template-columns: 1fr 1.6fr;
+      gap: 4rem;
+      align-items: start;
+    }
+    .contact-info h3 {
+      font-family: var(--ff-head);
+      font-size: 1.5rem;
+      font-weight: 600;
+      color: var(--text-primary);
+      text-transform: uppercase;
+      margin-bottom: 1rem;
+    }
+    .contact-info p {
+      color: var(--text-sec);
+      font-size: 0.95rem;
+      line-height: 1.8;
+      margin-bottom: 1.5rem;
+    }
+    .contact-detail {
+      display: flex;
+      align-items: center;
+      gap: 0.8rem;
+      margin-bottom: 1rem;
+      font-size: 0.9rem;
+      color: var(--text-sec);
+    }
+    .contact-detail svg { width: 18px; height: 18px; fill: var(--accent); flex-shrink: 0; }
+    .phone-box {
+      margin-top: 1.5rem;
+      padding: 1rem 1.2rem;
+      background: var(--accent-dim);
+      border: 1px solid rgba(12,210,164,0.25);
+      border-radius: var(--radius);
+    }
+    .phone-box p { font-family: var(--ff-mono); font-size: 0.78rem; color: var(--accent); margin-bottom: 0.3rem; }
+    .phone-num {
+      font-family: var(--ff-head);
+      font-size: 1.6rem;
+      font-weight: 600;
+      color: var(--text-primary);
+    }
+    .phone-hours {
+      font-size: 0.8rem;
+      color: var(--text-muted);
+      margin-top: 0.3rem;
+      font-family: var(--ff-mono);
+    }
+    /* Form */
+    .contact-form { display: flex; flex-direction: column; gap: 1.2rem; }
+    .form-group { display: flex; flex-direction: column; gap: 0.4rem; }
+    .form-group label {
+      font-family: var(--ff-mono);
+      font-size: 0.72rem;
+      color: var(--text-sec);
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+    }
+    .form-group input,
+    .form-group textarea {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 0.85rem 1rem;
+      color: var(--text-primary);
+      font-family: var(--ff-body);
+      font-size: 0.95rem;
+      transition: border-color var(--transition), box-shadow var(--transition);
+      outline: none;
+      resize: none;
+    }
+    .form-group input:focus,
+    .form-group textarea:focus {
+      border-color: var(--accent);
+      box-shadow: 0 0 0 3px var(--accent-dim);
+    }
+    .form-group input.error,
+    .form-group textarea.error { border-color: #FF5555; }
+    .field-error {
+      font-family: var(--ff-mono);
+      font-size: 0.68rem;
+      color: #FF5555;
+      letter-spacing: 0.05em;
+      display: none;
+    }
+    .field-error.visible { display: block; }
+    .form-group textarea { min-height: 140px; }
+    .form-note {
+      font-family: var(--ff-mono);
+      font-size: 0.72rem;
+      color: var(--text-muted);
+      line-height: 1.6;
+    }
+    /* Form status messages */
+    #form-success, #form-fallback {
+      display: none;
+      padding: 1rem 1.2rem;
+      border-radius: 6px;
+      font-family: var(--ff-mono);
+      font-size: 0.82rem;
+      letter-spacing: 0.05em;
+    }
+    #form-success {
+      background: var(--accent-dim);
+      border: 1px solid rgba(12,210,164,0.3);
+      color: var(--accent);
+    }
+    #form-fallback {
+      background: rgba(255,200,50,0.07);
+      border: 1px solid rgba(255,200,50,0.3);
+      color: #FFD060;
+    }
+    #form-fallback a { color: #FFD060; text-decoration: underline; }
+    /* Direct email link */
+    .direct-email {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      font-family: var(--ff-mono);
+      font-size: 0.78rem;
+      color: var(--text-muted);
+      transition: color var(--transition);
+      margin-top: 0.5rem;
+    }
+    .direct-email:hover { color: var(--accent); opacity: 1; }
+    .direct-email svg { width: 13px; height: 13px; fill: currentColor; }
+
+    /* ── FOOTER ────────────────────────────────────────────── */
+    footer {
+      background: var(--bg);
+      border-top: 1px solid var(--border);
+      padding: 2.5rem 0;
+    }
+    .footer-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 1rem;
+    }
+    .footer-left {
+      font-family: var(--ff-mono);
+      font-size: 0.78rem;
+      color: var(--text-muted);
+    }
+    .footer-left span { color: var(--accent); }
+    .footer-right {
+      display: flex;
+      align-items: center;
+      gap: 1.2rem;
+    }
+    .footer-social {
+      display: flex;
+      gap: 0.8rem;
+    }
+    .footer-social a {
+      font-family: var(--ff-mono);
+      font-size: 0.7rem;
+      color: var(--text-muted);
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      transition: color var(--transition);
+    }
+    .footer-social a:hover { color: var(--accent); opacity: 1; }
+    .footer-copy {
+      font-family: var(--ff-mono);
+      font-size: 0.72rem;
+      color: var(--text-muted);
+      display: flex;
+      align-items: center;
+      gap: 0.4rem;
+    }
+    .heart { color: #FF5555; }
+
+    /* ── RESPONSIVE ────────────────────────────────────────── */
+    @media (max-width: 800px) {
+      .nav-links { display: none; }
+      .nav-hamburger { display: flex; }
+      .about-grid { grid-template-columns: 1fr; }
+      .skills-layout { grid-template-columns: 1fr; }
+      .contact-layout { grid-template-columns: 1fr; }
+    }
+    @media (max-width: 500px) {
+      .section { padding: 70px 0; }
+      .container { padding: 0 1.2rem; }
+      .hero-name { font-size: 3rem; }
+    }
+  </style>
+</head>
+<body>
+
+<!-- ── NAVIGATION ─────────────────────────────────────────── -->
+<nav id="nav">
+  <div class="container nav-inner">
+    <a href="#hero" class="nav-logo">RS<span>.</span></a>
+    <ul class="nav-links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#education">Education</a></li>
+      <li><a href="#work">Experience</a></li>
+      <li class="nav-social">
+        <a href="https://www.linkedin.com/in/rafal-sadowski-90191830/" target="_blank" rel="noopener" aria-label="LinkedIn">
+          <svg viewBox="0 0 24 24"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+        </a>
+        <a href="https://github.com/sat4all" target="_blank" rel="noopener" aria-label="GitHub">
+          <svg viewBox="0 0 24 24"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>
+        </a>
+		<a href="https://www.credly.com/users/rafal-sadowski/badges" target="_blank" rel="noopener" aria-label="Credly Badges">
+          <svg viewBox="0 0 24 24"><path d="M12 2C9.386 2 7.274 4.112 7.274 6.726c0 .88.242 1.703.661 2.408L4.1 12.463a.75.75 0 0 0 0 1.06l1.06 1.06a.75.75 0 0 0 1.061 0l.53-.53v5.197C6.751 20.68 7.57 21.5 8.5 21.5h7c.93 0 1.749-.82 1.749-1.75v-5.197l.53.53a.75.75 0 0 0 1.06 0l1.061-1.06a.75.75 0 0 0 0-1.061l-3.835-3.329a4.454 4.454 0 0 0 .661-2.407C16.726 4.112 14.614 2 12 2zm0 1.5a3.226 3.226 0 0 1 3.226 3.226A3.226 3.226 0 0 1 12 9.952a3.226 3.226 0 0 1-3.226-3.226A3.226 3.226 0 0 1 12 3.5zm0 8.002c.598 0 1.168-.1 1.7-.277l1.549 1.346v6.679H8.751v-6.68l1.549-1.345A4.44 4.44 0 0 0 12 11.502zm0-6.252a1.476 1.476 0 1 0 0 2.952A1.476 1.476 0 0 0 12 5.25z"/></svg>
+        </a>																													   
+      </li>
+      <li><a href="#contact" class="nav-hire">Hire Me</a></li>
+    </ul>
+    <button class="nav-hamburger" id="hamburger" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<!-- Mobile Menu -->
+<div id="mobile-menu">
+  <a href="#about">About</a>
+  <a href="#projects">Projects</a>
+  <a href="#skills">Skills</a>
+  <a href="#education">Education</a>
+  <a href="#work">Experience</a>
+  <a href="#contact">Contact</a>
+  <div class="mobile-social">
+    <a href="https://www.linkedin.com/in/rafal-sadowski-90191830/" target="_blank" rel="noopener">LinkedIn</a>
+    <a href="https://github.com/sat4all" target="_blank" rel="noopener">GitHub</a>
+    <a href="https://www.credly.com/users/rafal-sadowski/badges" target="_blank" rel="noopener">Credly</a>
+  </div>
+</div>
+
+<!-- ── HERO ───────────────────────────────────────────────── -->
+<section id="hero">
+  <div class="hero-orb"></div>
+  <div class="container hero-content">
+    <p class="hero-tag">Available for hire · Dublin, Ireland</p>
+    <h1 class="hero-name">Rafal<br/><span>Sadowski</span></h1>
+    <p class="hero-title"><span class="typewriter" id="typewriter"></span></p>
+    <p class="hero-desc">
+      Network Designer &amp; IT professional with expertise in Linux, Cisco, cloud infrastructure, and systems administration. I believe great systems are built through people. I focus on building relationships, sharing knowledge, and growing alongside others.
+    </p>
+    <div class="hero-cta">
+      <a href="#contact" class="btn btn-primary">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4-8 5-8-5V6l8 5 8-5v2z"/></svg>
+        Get In Touch
+      </a>
+      <a href="#work" class="btn btn-outline">View Experience</a>
+      <div class="hero-scroll">
+        <div class="scroll-line"></div>
+        <span>Scroll</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── ABOUT ──────────────────────────────────────────────── -->
+<section id="about" class="section">
+  <div class="container">
+    <p class="section-subtitle reveal">Who I Am</p>
+    <h2 class="section-title reveal">About <span>Me</span></h2>
+    <div class="section-line reveal"></div>
+    <div class="about-grid">
+      <div class="about-text reveal">
+        <p>Experienced Technical Support Analyst with a demonstrated history of working in the information technology and services industry. Skilled in network design, Linux administration, storage systems, and virtualisation, with a strong foundation in project management and budgeting.</p>
+        <p>Honours Bachelor in Computer Science focused on IT Management, Networking, and Cloud Architecture from TU Dublin — Tallaght. Over 20 years of hands-on IT experience spanning enterprise support at Dell Technologies, freelance infrastructure projects, and public sector roles.</p>
+        <div class="about-info">
+          <div class="about-info-item"><strong>Location</strong> Dublin, Ireland</div>
+          <div class="about-info-item"><strong>Phone</strong> +353 877 556 749</div>
+          <div class="about-info-item"><strong>Avail.</strong> Immediate</div>
+          <div class="about-info-item"><strong>Lang.</strong> EN / PL</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── PROJECTS ───────────────────────────────────────────── -->
+<section id="projects" class="section">
+  <div class="container">
+    <p class="section-subtitle reveal">What I've Built</p>
+    <h2 class="section-title reveal">Significant <span>Projects</span></h2>
+    <div class="section-line reveal"></div>
+    <div class="projects-grid">
+
+      <div class="project-card reveal">
+        <div class="project-icon">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M1 9l2 2c4.97-4.97 13.03-4.97 18 0l2-2C16.93 2.93 7.08 2.93 1 9zm8 8l3 3 3-3c-1.65-1.66-4.34-1.66-6 0zm-4-4 2 2c2.76-2.76 7.24-2.76 10 0l2-2C15.14 9.14 8.87 9.14 5 13z"/></svg>
+        </div>
+        <h3>WiFi Routing Mesh Network</h3>
+        <p>Designed and deployed a distributed internet connection system allowing multiple users to share a single ISP connection across different locations using open-source Linux routing protocols.</p>
+        <div class="project-tags">
+          <span class="tag">Linux</span>
+          <span class="tag">B.A.T.M.A.N-adv</span>
+          <span class="tag">OLSR</span>
+        </div>
+      </div>
+
+      <div class="project-card reveal">
+        <div class="project-icon">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M4 20h16v2H4zm7-3-5.5-5.5 1.41-1.41L11 13.67V2h2v11.67l4.09-4.09 1.41 1.41z"/></svg>
+        </div>
+        <h3>Private Cloud Solution</h3>
+        <p>Built a private cloud storage solution using freeNAS and ownCloud for encrypted, large-volume SAN/NAS storage accessible via the internet from desktops, browsers, and mobile devices.</p>
+        <div class="project-tags">
+          <span class="tag">freeNAS</span>
+          <span class="tag">ownCloud</span>
+          <span class="tag">ZFS</span>
+          <span class="tag">RAID</span>
+        </div>
+      </div>
+
+      <div class="project-card reveal">
+        <div class="project-icon">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20 3H4v10c0 2.21 1.79 4 4 4h6c2.21 0 4-1.79 4-4v-3h2c1.11 0 2-.89 2-2V5c0-1.11-.89-2-2-2zm0 5h-2V5h2v3zM4 19h16v2H4z"/></svg>
+        </div>
+        <h3>Unified AI Platform</h3>
+        <p>Built a unified platform that queries multiple AI models at once, compares results, and selects the best answer—cutting costs via direct APIs while keeping full transparency and conversation history in one interface.</p>
+        <div class="project-tags">
+          <span class="tag">HTML/CSS/Python</span>
+		  <span class="tag">Multi-LLM</span>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ── SKILLS ─────────────────────────────────────────────── -->
+<section id="skills" class="section">
+  <div class="container">
+    <p class="section-subtitle reveal">What I Know</p>
+    <h2 class="section-title reveal">Skills &amp; <span>Abilities</span></h2>
+    <div class="section-line reveal"></div>
+    <div class="skills-layout">
+
+      <!-- Left: Technical Skills + Courses -->
+      <div>
+        <div class="skills-col reveal" style="margin-bottom: 2.5rem;">
+          <h3>Technical Skills</h3>
+          <div class="skill-item">
+            <div class="skill-header">
+              <span class="skill-name">Linux Administration</span>
+            </div>
+            <div class="skill-track"><div class="skill-fill" data-width="100"></div></div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-header">
+              <span class="skill-name">Cisco LAN/WIFI Networking Administration</span>
+            </div>
+            <div class="skill-track"><div class="skill-fill" data-width="100"></div></div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-header">
+              <span class="skill-name">VMware/Hyper-V Administration</span>
+            </div>
+            <div class="skill-track"><div class="skill-fill" data-width="100"></div></div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-header">
+              <span class="skill-name">Storage Systems Administration</span>
+            </div>
+            <div class="skill-track"><div class="skill-fill" data-width="100"></div></div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-header">
+              <span class="skill-name">Windows Server Administration</span>
+            </div>
+            <div class="skill-track"><div class="skill-fill" data-width="100"></div></div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-header">
+              <span class="skill-name">Cloud Architecture / DevOps</span>
+            </div>
+            <div class="skill-track"><div class="skill-fill" data-width="100"></div></div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-header">
+              <span class="skill-name">Python / Html / Css / Java / Scripting / Automation</span>
+            </div>
+            <div class="skill-track"><div class="skill-fill" data-width="100"></div></div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-header">
+              <span class="skill-name">Project Management</span>
+            </div>
+            <div class="skill-track"><div class="skill-fill" data-width="100"></div></div>
+          </div>
+        </div>
+
+        <div class="skills-col reveal">
+          <h3>Courses</h3>
+          <div class="services-list">
+            <div class="service-item"><span class="service-dot"></span>CCNA Routing and Switching · TU Dublin Computer Science</div>
+            <div class="service-item"><span class="service-dot"></span>Cisco CCNA Wireless (200-355) · Dell EMC</div>
+            <div class="service-item"><span class="service-dot"></span>Dell EMC Networking Campus Config &amp; Admin · Network Academy</div>
+            <div class="service-item"><span class="service-dot"></span>FC 101/102 Introduction to Fibre Channel Concepts · Dell EMC</div>
+            <div class="service-item"><span class="service-dot"></span>Hyper-V Bare Metal Windows 2016 · Dell EMC</div>
+            <div class="service-item"><span class="service-dot"></span>ITIL V3 · TU Dublin Computer Science</div>
+            <div class="service-item"><span class="service-dot"></span>Introduction to Dell Networking OS10 · Dell EMC</div>
+            <div class="service-item"><span class="service-dot"></span>Linux Admin Part 1 &amp; 2 (LPIC) · Dell EMC</div>
+            <div class="service-item"><span class="service-dot"></span>Microsoft Windows Server 2012 Managing a Server Environment</div>
+            <div class="service-item"><span class="service-dot"></span>PRINCE2® - PRojects IN Controlled Environments</div>
+            <div class="service-item"><span class="service-dot"></span>VMware NSX &amp; NSX-T ICM · vSAN Troubleshooting · vSphere ICM</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Right: Licenses + Interests -->
+      <div>
+        <div class="skills-col reveal" style="margin-bottom: 2.5rem;">
+          <h3>Certifications</h3>
+          <div class="services-list">
+            <div class="service-item"><span class="service-dot"></span>CCNA</div>
+            <div class="service-item"><span class="service-dot"></span>CompTIA Linux+</div>
+            <div class="service-item"><span class="service-dot"></span>Linux Professional Institute</div>
+            <div class="service-item"><span class="service-dot"></span>CompTIA Storage+</div>
+            <div class="service-item"><span class="service-dot"></span>Dell EMC Information Storage and Management</div>
+            <div class="service-item"><span class="service-dot"></span>Prince2</div>
+            <div class="service-item"><span class="service-dot"></span>SNIA Storage Professional</div>
+            <div class="service-item"><span class="service-dot"></span>VMware Certified Professional - DC Virtualization</div>
+            <div class="service-item"><span class="service-dot"></span>VMware vSphere 6.5</div>
+          </div>
+        </div>
+
+        <div class="skills-col reveal">
+          <h3>Interests</h3>
+          <div class="interests-grid">
+            <div class="interest-item"><span class="interest-icon">🤿</span> Diving</div>
+            <div class="interest-item"><span class="interest-icon">🚲</span> Bicycle</div>
+            <div class="interest-item"><span class="interest-icon">🏊</span> Swimming</div>
+            <div class="interest-item"><span class="interest-icon">🎾</span> Tennis</div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ── EDUCATION ──────────────────────────────────────────── -->
+<section id="education" class="section">
+  <div class="container">
+    <p class="section-subtitle reveal">Academic Background</p>
+    <h2 class="section-title reveal"><span>Education</span></h2>
+    <div class="section-line reveal"></div>
+    <div class="timeline">
+
+      <div class="timeline-item reveal">
+        <p class="timeline-date">2021</p>
+        <h3>Diploma, Business Innovation &amp; Digital Transformation</h3>
+        <h4>TU Dublin Computer Science</h4>
+        <span class="timeline-icon">
+          <svg viewBox="0 0 27.529 27.529"><path d="M23.458,16.267l-0.712-4.11l-8.713,5.195l-8.545-5.196l-0.71,4.436c0.003-0.006,0.01-0.012,0.017-0.019c-0.102,0.17-0.158,0.345-0.158,0.524c0,1.567,6.577,6.393,8.768,6.393c2.193,0,10.196-4.825,10.196-6.393C23.601,16.929,23.545,16.764,23.458,16.267z M14.101,16.434L0.711,8.32l13.427-4.282L27.529,8.26L14.101,16.434z M0.803,9.038L0,17.929l0.803,2.666l0.744-2.666L0.803,9.038z"/></svg>
+          Professional Development
+        </span>
+      </div>
+
+      <div class="timeline-item reveal">
+        <p class="timeline-date">2020 – 2021</p>
+        <h3>Diploma, Dev Ops</h3>
+        <h4>CCT College Dublin</h4>
+        <p style="color: var(--text-sec); font-size: 0.9rem; margin-top: 0.5rem;">Activities and societies: Docker, Kubernetes, Cloud</p>
+        <p style="color: var(--text-sec); font-size: 0.85rem; margin-top: 0.5rem; line-height: 1.6;">DevOps combining cultural philosophies, practices, and tools to deliver applications at high velocity — containers, CI/CD, cloud-native infrastructure.</p>
+        <span class="timeline-icon">
+          <svg viewBox="0 0 97.385 97.385"><g><path d="M97.265,71.261c-0.093-0.108-0.23-0.172-0.374-0.172H0.494c-0.144,0-0.28,0.063-0.374,0.172c-0.094,0.108-0.136,0.253-0.115,0.396c0.014,0.09,1.468,9.016,12.753,9.016h71.869c11.284,0,12.738-8.926,12.753-9.016C97.4,71.514,97.358,71.369,97.265,71.261z M55.942,77.547h-14.5v-3.334h14.5V77.547z"/><path d="M10.507,67.619h76.37c1.104,0,2-0.896,2-2V18.713c0-1.104-0.896-2-2-2h-76.37c-1.104,0-2,0.896-2,2v46.906C8.507,66.723,9.403,67.619,10.507,67.619z M15.507,23.713h66.37v36.906h-66.37V23.713z"/></g></svg>
+          Diploma awarded
+        </span>
+      </div>
+
+      <div class="timeline-item reveal">
+        <p class="timeline-date">2012 – 2016</p>
+        <h3>Honours Bachelor in Computer Science</h3>
+        <h4>TU Dublin Computer Science</h4>
+        <p style="color: var(--text-sec); font-size: 0.9rem; margin-top: 0.5rem;">IT Management / Networking / Cloud Architecture</p>
+        <span class="timeline-icon">
+          <svg viewBox="0 0 27.529 27.529"><path d="M23.458,16.267l-0.712-4.11l-8.713,5.195l-8.545-5.196l-0.71,4.436c0.003-0.006,0.01-0.012,0.017-0.019c-0.102,0.17-0.158,0.345-0.158,0.524c0,1.567,6.577,6.393,8.768,6.393c2.193,0,10.196-4.825,10.196-6.393C23.601,16.929,23.545,16.764,23.458,16.267z M14.101,16.434L0.711,8.32l13.427-4.282L27.529,8.26L14.101,16.434z M0.803,9.038L0,17.929l0.803,2.666l0.744-2.666L0.803,9.038z"/></svg>
+          Degree awarded
+        </span>
+      </div>
+
+      <div class="timeline-item reveal">
+        <p class="timeline-date">2009 – 2012</p>
+        <h3>Bachelor's degree, International Hospitality &amp; Tourism Management</h3>
+        <h4>Technological University Dublin</h4>
+        <span class="timeline-icon">
+          <svg viewBox="0 0 27.529 27.529"><path d="M23.458,16.267l-0.712-4.11l-8.713,5.195l-8.545-5.196l-0.71,4.436c0.003-0.006,0.01-0.012,0.017-0.019c-0.102,0.17-0.158,0.345-0.158,0.524c0,1.567,6.577,6.393,8.768,6.393c2.193,0,10.196-4.825,10.196-6.393C23.601,16.929,23.545,16.764,23.458,16.267z M14.101,16.434L0.711,8.32l13.427-4.282L27.529,8.26L14.101,16.434z M0.803,9.038L0,17.929l0.803,2.666l0.744-2.666L0.803,9.038z"/></svg>
+          Degree awarded
+        </span>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ── WORK EXPERIENCE ────────────────────────────────────── -->
+<section id="work" class="section">
+  <div class="container">
+    <p class="section-subtitle reveal">Career History</p>
+    <h2 class="section-title reveal">Work <span>Experience</span></h2>
+    <div class="section-line reveal"></div>
+
+    <div class="tabs reveal" role="tablist">
+      <button class="tab-btn active" data-tab="dell" role="tab">Dell Technologies</button>
+      <button class="tab-btn" data-tab="freelance" role="tab">Freelance IT</button>
+      <button class="tab-btn" data-tab="hse" role="tab">HSE</button>
+      <button class="tab-btn" data-tab="ashdown" role="tab">Ashdown Park</button>
+      <button class="tab-btn" data-tab="ecs" role="tab">ECS</button>
+    </div>
+
+    <!-- DELL — expanded with full duties -->
+    <div class="tab-panel active" id="tab-dell">
+      <p class="work-role">Out of Hours Storage &amp; Networking Support</p>
+      <p class="work-company">Dell Technologies · Dublin, Ireland</p>
+      <p class="work-date">April 2021 – Present · 5 yrs 1 mo</p>
+      <div class="work-duties">
+        <div class="work-duty">Provide out-of-hours escalation support for enterprise storage and networking incidents, ensuring SLA compliance for global customers</div>
+        <div class="work-duty">Diagnose and resolve critical issues across Dell EMC PowerStore, PowerMax, Unity, Isilon, and EqualLogic storage platforms</div>
+        <div class="work-duty">Perform root cause analysis on SAN/NAS failures, fibre channel fabric issues, and network configuration anomalies</div>
+        <div class="work-duty">Analyse performance data and system logs to identify bottlenecks and recommend proactive remediation steps</div>
+        <div class="work-duty">Collaborate with on-call engineering teams across EMEA, APJ, and Americas to coordinate rapid incident resolution</div>
+        <div class="work-duty">Document troubleshooting procedures and contribute to internal knowledge base, reducing repeat escalations by standardising resolution paths</div>
+      </div>
+
+      <div class="work-sub">
+        <p class="work-role">Senior Analyst</p>
+        <p class="work-company">Dell Technologies · Cherrywood, Dublin</p>
+        <p class="work-date">December 2018 – April 2021 · 2 yrs 5 mos</p>
+        <div class="work-duties">
+          <div class="work-duty">Led technical escalations for Tier-2 and Tier-3 storage cases, mentoring junior analysts through complex problem-solving workflows</div>
+          <div class="work-duty">Conducted in-depth data analysis and trend reporting to identify recurring customer pain points and feed back to engineering teams</div>
+          <div class="work-duty">Managed VMware vSphere and vSAN environment troubleshooting for enterprise virtualisation customers</div>
+          <div class="work-duty">Completed advanced certifications in VMware VCAP 6.5, NSX-T, and vSAN to support increasingly complex customer environments</div>
+        </div>
+      </div>
+
+      <div class="work-sub">
+        <p class="work-role">Enterprise Technical Support Analyst</p>
+        <p class="work-company">Dell Technologies · County Dublin, Ireland</p>
+        <p class="work-date">January 2017 – December 2018 · 2 yrs</p>
+        <div class="work-duties">
+          <div class="work-duty">Delivered Tier-1 and Tier-2 technical support for enterprise networking and storage products to international enterprise clients</div>
+          <div class="work-duty">Configured and troubleshot Cisco and Dell switching environments, resolving VLAN, spanning tree, and routing issues</div>
+          <div class="work-duty">Completed CCNA, CompTIA Linux+, Storage+, and Dell EMC Associate certifications during this tenure</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="tab-panel" id="tab-freelance">
+      <p class="work-role">IT Engineer</p>
+      <p class="work-company">Freelance Information Technology and Service · Dublin, Leinster, Ireland</p>
+      <p class="work-date">2000 – 2016 · 16 yrs</p>
+      <div class="work-duties">
+        <div class="work-duty">Administration and configuration of Linux systems (OpenWrt, Gargoyle, Ubuntu, Debian)</div>
+        <div class="work-duty">Administration and network implementation (AP/Routers and Mesh routing protocols)</div>
+        <div class="work-duty">Installation and configuration of Windows desktop/laptop and Windows Server 2012, 2008</div>
+        <div class="work-duty">Installation, configuration and administration of ownCloud and FreeNAS storage solutions</div>
+        <div class="work-duty">Smart house installation and implementation</div>
+        <div class="work-duty">Cisco router and switches configuration</div>
+      </div>
+    </div>
+
+    <div class="tab-panel" id="tab-hse">
+      <p class="work-role">IT Technician</p>
+      <p class="work-company">Health Service Executive (HSE)</p>
+      <p class="work-date">February 2015 – August 2015 · 7 mos</p>
+      <div class="work-duties">
+        <div class="work-duty">Provided desktop and infrastructure support across HSE facilities, supporting clinical staff with hardware, networking, and software issues</div>
+        <div class="work-duty">Assisted with deployment and maintenance of Windows workstations in a regulated healthcare environment</div>
+      </div>
+    </div>
+
+    <div class="tab-panel" id="tab-ashdown">
+      <p class="work-role">Restaurant Supervisor</p>
+      <p class="work-company">Ashdown Park Hotel · Gorey, Co. Wexford</p>
+      <p class="work-date">September 2007 – June 2009 · 1 yr 10 mos</p>
+    </div>
+
+    <div class="tab-panel" id="tab-ecs">
+      <p class="work-role">IT Engineer</p>
+      <p class="work-company">Engineer's Computer Studio (ECS) · Poland</p>
+      <p class="work-date">2003 – 2006 · 3 yrs</p>
+      <div class="work-duties">
+        <div class="work-duty">Computer assembly</div>
+        <div class="work-duty">Installation and configuration of computer networks</div>
+        <div class="work-duty">Installation and configuration of Microsoft Windows servers and desktops</div>
+        <div class="work-duty">Installation and configuration of Microsoft Office</div>
+        <div class="work-duty">Installation and configuration of Linux access points and routers</div>
+        <div class="work-duty">Customer care</div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ── CONTACT ────────────────────────────────────────────── -->
+<section id="contact" class="section">
+  <div class="container">
+    <p class="section-subtitle reveal">Let's Talk</p>
+    <h2 class="section-title reveal">Contact <span>Me</span></h2>
+    <div class="section-line reveal"></div>
+    <div class="contact-layout">
+
+      <div class="contact-info reveal">
+        <h3>Get In Touch</h3>
+        <p>I am currently open to new opportunities. Whether you have a position, a project, or just want to connect — I would love to hear from you.</p>
+        <div class="contact-detail">
+          <svg viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
+          Dublin, Ireland
+        </div>
+        <div class="contact-detail">
+          <svg viewBox="0 0 24 24"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>
+          +353 877 556 749
+        </div>
+        <div class="contact-detail">
+          <svg viewBox="0 0 24 24"><path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4-8 5-8-5V6l8 5 8-5v2z"/></svg>
+          <a href="mailto:rafal1509@gmail.com" style="color: var(--text-sec);">rafal1509@gmail.com</a>
+        </div>
+        <div class="phone-box">
+          <p>📞 Contact Hours</p>
+          <div class="phone-num">+353 877 556 749</div>
+          <div class="phone-hours">Mon–Fri: 09:00–22:00 · Sat–Sun: 10:00–18:00</div>
+        </div>
+      </div>
+
+      <div class="reveal">
+        <form class="contact-form" id="ContactForm" novalidate>
+          <div class="form-group">
+            <label for="name">Your Name</label>
+            <input type="text" id="name" name="name" placeholder="John Smith" autocomplete="name"/>
+            <span class="field-error" id="err-name">Please enter your name</span>
+          </div>
+          <div class="form-group">
+            <label for="email">Email Address</label>
+            <input type="email" id="email" name="email" placeholder="john@company.com" autocomplete="email"/>
+            <span class="field-error" id="err-email">Please enter a valid email address</span>
+          </div>
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" placeholder="Tell me about the opportunity..."></textarea>
+            <span class="field-error" id="err-message">Please enter a message</span>
+          </div>
+          <div id="form-success">
+            ✓ Your email client should now be open with a pre-filled message. Hit Send to reach me!
+          </div>
+          <div id="form-fallback">
+            ⚠ Couldn't open your email client automatically. Please email me directly at <a href="mailto:rafal1509@gmail.com">rafal1509@gmail.com</a>
+          </div>
+          <button type="submit" class="btn btn-primary" id="submit-btn">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M2.01 21L23 12 2.01 3 2 10l15 2-15 2z"/></svg>
+            Send Message
+          </button>
+          <p class="form-note">
+            Clicking Send will open your default email client with the message pre-filled.<br/>
+            No data is sent to any server — everything stays local.
+            <br/><br/>
+            Prefer to email directly?
+            <a href="mailto:rafal1509@gmail.com" class="direct-email" style="display:inline;">
+              rafal1509@gmail.com
+            </a>
+          </p>
+        </form>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ── FOOTER ─────────────────────────────────────────────── -->
+<footer>
+  <div class="container footer-inner">
+    <div class="footer-left">
+      <span>Rafal Sadowski</span> · Network Designer &amp; IT Professional · Dublin
+    </div>
+    <div class="footer-right">
+      <div class="footer-social">
+        <a href="https://www.linkedin.com/in/rafal-sadowski-90191830" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="https://github.com/sat4all" target="_blank" rel="noopener">GitHub</a>
+		<a href="https://www.credly.com/users/rafal-sadowski/badges" target="_blank" rel="noopener">Credly</a>
+        <a href="mailto:rafal1509@gmail.com">Email</a>
+      </div>
+      <div class="footer-copy">Made with <span class="heart">♥</span> in Dublin</div>
+    </div>
+  </div>
+</footer>
+
+<!-- ══════════════════════════════════════════════════════════
+     JAVASCRIPT
+═══════════════════════════════════════════════════════════ -->
+<script>
+'use strict';
+
+/* ── 1. NAVIGATION ────────────────────────────────────────── */
+const nav = document.getElementById('nav');
+const hamburger = document.getElementById('hamburger');
+const mobileMenu = document.getElementById('mobile-menu');
+
+window.addEventListener('scroll', () => {
+  nav.classList.toggle('scrolled', window.scrollY > 60);
+}, { passive: true });
+
+hamburger.addEventListener('click', () => {
+  hamburger.classList.toggle('open');
+  mobileMenu.classList.toggle('open');
+  document.body.style.overflow = mobileMenu.classList.contains('open') ? 'hidden' : '';
+});
+
+mobileMenu.querySelectorAll('a').forEach(a => {
+  a.addEventListener('click', () => {
+    hamburger.classList.remove('open');
+    mobileMenu.classList.remove('open');
+    document.body.style.overflow = '';
+  });
+});
+
+/* ── 2. TYPEWRITER ────────────────────────────────────────── */
+(function() {
+  const el = document.getElementById('typewriter');
+  const words = [
+    'Network Designer',
+    'System Administrator',
+    'Cisco Engineer',
+    'Linux Expert',
+    'Project Manager'
+  ];
+  let wi = 0, ci = 0, deleting = false;
+  const speed = { type: 80, delete: 45, pause: 1800 };
+
+  function tick() {
+    const word = words[wi];
+    if (!deleting) {
+      el.textContent = word.slice(0, ++ci);
+      if (ci === word.length) {
+        deleting = true;
+        setTimeout(tick, speed.pause);
+        return;
+      }
+    } else {
+      el.textContent = word.slice(0, --ci);
+      if (ci === 0) {
+        deleting = false;
+        wi = (wi + 1) % words.length;
+      }
+    }
+    setTimeout(tick, deleting ? speed.delete : speed.type);
+  }
+  setTimeout(tick, 600);
+})();
+
+/* ── 3. SCROLL REVEAL ─────────────────────────────────────── */
+const revealObserver = new IntersectionObserver((entries) => {
+  entries.forEach((entry) => {
+    if (entry.isIntersecting) {
+      const siblings = entry.target.parentElement.querySelectorAll('.reveal');
+      const idx = Array.from(siblings).indexOf(entry.target);
+      entry.target.style.transitionDelay = (idx * 80) + 'ms';
+      entry.target.classList.add('visible');
+      revealObserver.unobserve(entry.target);
+    }
+  });
+}, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+
+document.querySelectorAll('.reveal').forEach(el => revealObserver.observe(el));
+
+/* ── 4. SKILL BARS ────────────────────────────────────────── */
+// FIX: trigger on skills section visibility, animate all fills
+const skillsSection = document.getElementById('skills');
+let barsAnimated = false;
+
+const barObserver = new IntersectionObserver((entries) => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting && !barsAnimated) {
+      barsAnimated = true;
+      document.querySelectorAll('.skill-fill').forEach(fill => {
+        const target = fill.dataset.width;
+        if (target) {
+          // Small delay to ensure transition is visible after reveal
+          setTimeout(() => { fill.style.width = target + '%'; }, 200);
+        }
+      });
+      barObserver.unobserve(entry.target);
+    }
+  });
+}, { threshold: 0.15 });
+
+if (skillsSection) barObserver.observe(skillsSection);
+
+/* ── 5. TABS ──────────────────────────────────────────────── */
+document.querySelectorAll('.tab-btn').forEach(btn => {
+  btn.addEventListener('click', () => {
+    const target = btn.dataset.tab;
+    document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+    document.querySelectorAll('.tab-panel').forEach(p => p.classList.remove('active'));
+    btn.classList.add('active');
+    const panel = document.getElementById('tab-' + target);
+    if (panel) panel.classList.add('active');
+  });
+});
+
+/* ── 6. CONTACT FORM (mailto with fallback) ───────────────── */
+const form = document.getElementById('ContactForm');
+const successMsg = document.getElementById('form-success');
+const fallbackMsg = document.getElementById('form-fallback');
+
+form.addEventListener('submit', (e) => {
+  e.preventDefault();
+  let valid = true;
+
+  const nameEl    = document.getElementById('name');
+  const emailEl   = document.getElementById('email');
+  const messageEl = document.getElementById('message');
+
+  // Reset errors
+  [nameEl, emailEl, messageEl].forEach(el => {
+    el.classList.remove('error');
+  });
+  document.querySelectorAll('.field-error').forEach(el => el.classList.remove('visible'));
+
+  if (!nameEl.value.trim()) {
+    nameEl.classList.add('error');
+    document.getElementById('err-name').classList.add('visible');
+    valid = false;
+  }
+  if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(emailEl.value.trim())) {
+    emailEl.classList.add('error');
+    document.getElementById('err-email').classList.add('visible');
+    valid = false;
+  }
+  if (!messageEl.value.trim()) {
+    messageEl.classList.add('error');
+    document.getElementById('err-message').classList.add('visible');
+    valid = false;
+  }
+
+  if (!valid) return;
+
+  const subject = encodeURIComponent('Hiring Inquiry from ' + nameEl.value.trim());
+  const body    = encodeURIComponent(
+    'Hi Rafal,\n\n' +
+    'My name is ' + nameEl.value.trim() + '.\n' +
+    'You can reply to me at: ' + emailEl.value.trim() + '\n\n' +
+    'Message:\n' + messageEl.value.trim() + '\n\n' +
+    'Kind regards,\n' + nameEl.value.trim()
+  );
+
+  const mailtoUrl = `mailto:rafal1509@gmail.com?subject=${subject}&body=${body}`;
+
+  // Detect if mailto: likely worked by checking if page lost focus
+  // (email client opened). If not, show fallback after a short delay.
+  let clientOpened = false;
+  const visibilityHandler = () => { clientOpened = true; };
+  window.addEventListener('blur', visibilityHandler, { once: true });
+
+  window.location.href = mailtoUrl;
+
+  setTimeout(() => {
+    window.removeEventListener('blur', visibilityHandler);
+    if (clientOpened) {
+      successMsg.style.display = 'block';
+      fallbackMsg.style.display = 'none';
+    } else {
+      // Email client may not be set up — show fallback
+      successMsg.style.display = 'none';
+      fallbackMsg.style.display = 'block';
+    }
+  }, 800);
+
+  nameEl.value = '';
+  emailEl.value = '';
+  messageEl.value = '';
+
+  setTimeout(() => {
+    successMsg.style.display = 'none';
+    fallbackMsg.style.display = 'none';
+  }, 10000);
+});
+
+/* ── 7. ACTIVE NAV HIGHLIGHT ON SCROLL ────────────────────── */
+const sections = document.querySelectorAll('section[id]');
+const navAnchors = document.querySelectorAll('.nav-links a[href^="#"]');
+
+const sectionObserver = new IntersectionObserver((entries) => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) {
+      navAnchors.forEach(a => {
+        a.style.color = a.getAttribute('href') === '#' + entry.target.id
+          ? 'var(--accent)' : '';
+      });
+    }
+  });
+}, { threshold: 0.4 });
+
+sections.forEach(s => sectionObserver.observe(s));
+
+</script>
+</body>
+</html>
